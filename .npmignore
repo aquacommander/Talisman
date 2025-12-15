@@ -1,0 +1,11 @@
+node_modules
+experiments
+benchmark
+.babelrc
+.gitignore
+.npmignore
+*.yml
+build
+src
+test
+babel-plugin.js
